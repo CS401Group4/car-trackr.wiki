@@ -3,29 +3,28 @@
 ## Work Instance 1-X
 
 <img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step1.png" alt="drawing" width="200"/>
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step1.png)
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step2.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step2.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step3.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step3.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step4.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step4.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step5.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step5.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step6.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step6.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step7.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step7.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step8.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step8.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step9.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step9.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step10.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step10.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step11.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step11.png" alt="drawing" width="200"/>
 
-![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step12.png)
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step12.png" alt="drawing" width="200"/>
 
 ## Database Instance 1
 
