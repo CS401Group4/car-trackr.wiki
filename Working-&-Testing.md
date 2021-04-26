@@ -1,5 +1,9 @@
 ## Testing
 
+Code testing was done primarily for the 2 models that we are using for the application - Vehicle and Tasks model.
+
+Each of the setter and getter methods are tested using JUnit
+
 ![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Test1.png)
 
 ![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Test2.png)
