@@ -27,3 +27,15 @@
 ![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step12.png)
 
 ## Database Instance 1
+
+![](http://csweb01.csueastbay.edu/~bc9762/project3/images/DB1.png)
+
+![](http://csweb01.csueastbay.edu/~bc9762/project3/images/DB2.png)
+
+![](http://csweb01.csueastbay.edu/~bc9762/project3/images/DB3.png)
+
+![](http://csweb01.csueastbay.edu/~bc9762/project3/images/DB4.png)
+
+![](http://csweb01.csueastbay.edu/~bc9762/project3/images/DB5.png)
+
+![](http://csweb01.csueastbay.edu/~bc9762/project3/images/DB6.png)
