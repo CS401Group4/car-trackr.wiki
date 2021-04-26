@@ -2,6 +2,7 @@
 
 ## Work Instance 1-X
 
+<img src="http://csweb01.csueastbay.edu/~bc9762/project3/images/Step1.png" alt="drawing" width="200"/>
 ![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step1.png)
 
 ![](http://csweb01.csueastbay.edu/~bc9762/project3/images/Step2.png)
